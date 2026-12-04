@@ -15,7 +15,7 @@ permissions:
 jobs:
   lint:
     # yamllint disable-line rule:line-length
-    uses: timmo001/workflows/.github/workflows/lint-general.yml@959c3945ed9a26f2728c77683a8d42b1d51b5347 # 20261201.0
+    uses: timmo001/workflows/.github/workflows/lint-general.yml@ab8e8772a62449c23e9ac80b4e63945a6e6f87cb # 20261204.0
     with:
       lint-markdown: true
       lint-yaml: true
@@ -23,15 +23,15 @@ jobs:
 
   jsonlint:
     # yamllint disable-line rule:line-length
-    uses: timmo001/workflows/.github/workflows/lint-jsonlint.yml@959c3945ed9a26f2728c77683a8d42b1d51b5347 # 20261201.0
+    uses: timmo001/workflows/.github/workflows/lint-jsonlint.yml@ab8e8772a62449c23e9ac80b4e63945a6e6f87cb # 20261204.0
 
   markdown-links:
     # yamllint disable-line rule:line-length
-    uses: timmo001/workflows/.github/workflows/lint-markdown-links.yml@959c3945ed9a26f2728c77683a8d42b1d51b5347 # 20261201.0
+    uses: timmo001/workflows/.github/workflows/lint-markdown-links.yml@ab8e8772a62449c23e9ac80b4e63945a6e6f87cb # 20261204.0
 
   shellcheck:
     # yamllint disable-line rule:line-length
-    uses: timmo001/workflows/.github/workflows/lint-shellcheck.yml@959c3945ed9a26f2728c77683a8d42b1d51b5347 # 20261201.0
+    uses: timmo001/workflows/.github/workflows/lint-shellcheck.yml@ab8e8772a62449c23e9ac80b4e63945a6e6f87cb # 20261204.0
     with:
       scandir: ./.scripts
       severity: warning
